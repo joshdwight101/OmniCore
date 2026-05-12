@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+<PropertyGroup>
+<OutputType>WinExe</OutputType>
+<TargetFramework>net8.0-windows</TargetFramework>
+<UseWPF>true</UseWPF>
+<AssemblyName>OmniCore</AssemblyName>
+<RootNamespace>OmniCore</RootNamespace>
+<ImplicitUsings>enable</ImplicitUsings>
+<Nullable>enable</Nullable>
+</PropertyGroup>
+
+<ItemGroup>
+<PackageReference Include="System.Management" Version="8.0.0" />
+</ItemGroup>
+
+</Project>

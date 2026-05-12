@@ -1,0 +1,6 @@
+C:\ProgramData\JD-Github\OmniCore\obj\Debug\net8.0-windows\OmniCore.csproj.AssemblyReference.cache
+C:\ProgramData\JD-Github\OmniCore\obj\Debug\net8.0-windows\OmniCore.GeneratedMSBuildEditorConfig.editorconfig
+C:\ProgramData\JD-Github\OmniCore\obj\Debug\net8.0-windows\OmniCore.AssemblyInfoInputs.cache
+C:\ProgramData\JD-Github\OmniCore\obj\Debug\net8.0-windows\OmniCore.AssemblyInfo.cs
+C:\ProgramData\JD-Github\OmniCore\obj\Debug\net8.0-windows\OmniCore.csproj.CoreCompileInputs.cache
+C:\ProgramData\JD-Github\OmniCore\obj\Debug\net8.0-windows\OmniCore.sourcelink.json
